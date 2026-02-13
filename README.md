@@ -64,8 +64,11 @@ python -m venv venv
 source venv/bin/activate      # Linux/Mac
 venv\Scripts\activate         # Windows
 pip install -r requirements.txt
+cd ./serverSide/
 python manage.py migrate
 python manage.py runserver
+cd ..
+py test.py
 ```
 
 ### Frontend
@@ -110,4 +113,5 @@ npm run dev
 | Admin    | Manage articles, Delete any comment |
 
 ---
+
 
